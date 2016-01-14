@@ -1,1 +1,8 @@
-coming soon...
+#### [Orders.com.BLL.Tests](https://github.com/peasy/Samples/tree/master/Orders.com.BLL.Tests)
+#### [Orders.com.BLL](https://github.com/peasy/Samples/tree/master/Orders.com.BLL)
+#### [Orders.com.DAL.EF](https://github.com/peasy/Samples/tree/master/Orders.com.DAL.EF)
+#### [Orders.com.DAL.Http](https://github.com/peasy/Samples/tree/master/Orders.com.DAL.Http)
+#### [Orders.com.DAL.InMemory](https://github.com/peasy/Samples/tree/master/Orders.com.DAL.InMemory)
+#### [Orders.com.WPF](https://github.com/peasy/Samples/tree/master/Orders.com.WPF)
+#### [Orders.com.Web.Api](https://github.com/peasy/Samples/tree/master/Orders.com.Web.Api)
+#### [Orders.com.Web.MVC](https://github.com/peasy/Samples/tree/master/Orders.com.Web.MVC)
