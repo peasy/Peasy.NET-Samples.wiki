@@ -11,7 +11,7 @@ Represents the middle-tier written with peasy.  Contains business services, comm
 Represents [data proxy](https://github.com/peasy/Peasy.NET/wiki/Data-Proxy) implementations that when consumed by the business services, interacts with Entity Framework 6.0 to communicate with a SQL Server database.  This project contains a nuget reference to [Peasy.DAL.EF6](https://github.com/peasy/Peasy.DataProxy.EF6).
 
 #### [Orders.com.DAL.Http](https://github.com/peasy/Samples/tree/master/Orders.com.DAL.Http)
-Represents [data proxy](https://github.com/peasy/Peasy.NET/wiki/Data-Proxy) implementations that when consumed by the business services, issue HTTP invocations to communicate with the [Web Api application]().  This project contains a nuget reference to [Peasy.DAL.Http](https://github.com/peasy/Peasy.DataProxy.Http).
+Represents [data proxy](https://github.com/peasy/Peasy.NET/wiki/Data-Proxy) implementations that when consumed by the business services, issue HTTP invocations to communicate with the [Web Api application](https://github.com/peasy/Samples/wiki/Solution-and-project-structure#orderscomwebapi).  This project contains a nuget reference to [Peasy.DAL.Http](https://github.com/peasy/Peasy.DataProxy.Http).
 
 #### [Orders.com.DAL.InMemory](https://github.com/peasy/Samples/tree/master/Orders.com.DAL.InMemory)
 Represents [data proxy](https://github.com/peasy/Peasy.NET/wiki/Data-Proxy) implementations that when consumed by the business services, interacts with in-memory data stores.
