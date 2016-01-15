@@ -4,7 +4,7 @@ The Orders.com solution contains projects for the middle tier, tests for the mid
 Contains unit tests for classes in Orders.com.BLL.
 
 #### [Orders.com.BLL](https://github.com/peasy/Samples/tree/master/Orders.com.BLL)
-Represents the middle-tier written with peasy.  Contains business services, commands, and rules.
+Represents the middle-tier written with peasy and can be consumed by any .NET client.  Contains business services, commands, and rules.  This project contains a nuget reference to [peasy](https://github.com/peasy/Peasy.NET).
 
 #### [Orders.com.DAL.EF](https://github.com/peasy/Samples/tree/master/Orders.com.DAL.EF)
 Represents [data proxy](https://github.com/peasy/Peasy.NET/wiki/Data-Proxy) implementations that when consumed by the business services, interacts with Entity Framework 6.0 to communicate with a SQL Server database.  This project contains a nuget reference to [Peasy.DAL.EF6](https://github.com/peasy/Peasy.DataProxy.EF6).
