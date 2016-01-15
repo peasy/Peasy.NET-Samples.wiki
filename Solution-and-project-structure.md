@@ -1,5 +1,4 @@
-The Orders.com solution contains projects for the middle tier, tests for the middle tier, UI, and HTTP Services.  This solution is a real world example of how one might create their solution.  Creating a solution in th
-
+The Orders.com solution contains projects for the middle tier, tests for the middle tier, UI, and HTTP Services.  The projects within this solution are the suggested layout for applications that consume a middle tier written with the peasy framework. 
 
 #### [Orders.com.BLL.Tests](https://github.com/peasy/Samples/tree/master/Orders.com.BLL.Tests)
 Contains unit tests for classes in Orders.com.BLL.
@@ -21,7 +20,7 @@ This project contains a nuget reference to [Peasy.DAL.InMemory](https://github.c
 Represents the windows client version of the Orders.com application.  This application consumes the [Orders.com.BLL](https://github.com/peasy/Samples/wiki/Solution-and-project-structure#orderscombll) project and supports [multiple data proxy configurations](https://github.com/peasy/Samples#configurations).
 
 #### [Orders.com.Web.Api](https://github.com/peasy/Samples/tree/master/Orders.com.Web.Api)
-Represents the HTTP client version of the Orders.com application.  This application consumes the [Orders.com.BLL](https://github.com/peasy/Samples/wiki/Solution-and-project-structure#orderscombll) project and supports [multiple data proxy configurations](https://github.com/peasy/Samples#configurations).  This application can be consumed by both .NET and non-.NET clients via the HTTP protocol.
+Represents the HTTP client version of the Orders.com application.  This application consumes the [Orders.com.BLL](https://github.com/peasy/Samples/wiki/Solution-and-project-structure#orderscombll) project and supports [multiple data proxy configurations](https://github.com/peasy/Samples#configurations).  This application can be consumed by .NET and non-.NET clients via the HTTP protocol.
 
 #### [Orders.com.Web.MVC](https://github.com/peasy/Samples/tree/master/Orders.com.Web.MVC)
 Represents the web client version of the Orders.com application.  This application consumes the [Orders.com.BLL](https://github.com/peasy/Samples/wiki/Solution-and-project-structure#orderscombll) project and supports [multiple data proxy configurations](https://github.com/peasy/Samples#configurations).
