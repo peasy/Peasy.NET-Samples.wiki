@@ -16,3 +16,5 @@ void MainWindow_Loaded(object sender, RoutedEventArgs e)
 The ```ConfigureInMemoryUsage``` method instantiates the business services and passes concrete [in-memory data proxies](https://github.com/peasy/Peasy.DataProxy.InMemory) to them for data access.
 
 To run the application, ensure that the WPF project is set as the startup project.
+
+Watch the configuration video [here](https://youtu.be/_3OqgR3Fk30).
