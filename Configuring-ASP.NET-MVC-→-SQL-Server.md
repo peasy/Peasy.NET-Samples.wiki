@@ -10,3 +10,5 @@ Notice that there are three configuration sections for data proxies; Entity Fram
 Before running the application, be sure to [setup SQL Server](https://github.com/peasy/Samples#sql-server-setup) after changing the configuration. 
 
 To run the application, ensure that the MVC project is set as the startup project.
+
+Watch the configuration video [here](https://youtu.be/z9vg8lf9HTM).
