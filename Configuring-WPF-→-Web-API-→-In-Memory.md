@@ -23,3 +23,5 @@ The next step is to configure the Web API project.  The Web API project uses dyn
 Notice that there are two configuration sections for data proxies; one for Entity Framework and one for In-Memory, respectively.  Simply ensure that the ```Entity Framework Data Proxies``` section is commented out and the ```In Memory Data Proxies``` section is uncommented.
 
 To run the application, set the WPF and Web Api projects as the startup projects in the solution and run the application.
+
+Watch the configuration video [here](https://youtu.be/FAHlWceR_8A).
