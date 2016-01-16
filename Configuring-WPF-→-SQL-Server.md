@@ -17,3 +17,5 @@ The ```ConfigureEFUsage``` method instantiates the business services and passes 
 Before running the application, be sure to [setup SQL Server](https://github.com/peasy/Samples#sql-server-setup) after changing the configuration. 
 
 To run the application, ensure that the WPF project is set as the startup project.
+
+Watch the configuration video [here](https://youtu.be/LR1IuSnf9yc).
