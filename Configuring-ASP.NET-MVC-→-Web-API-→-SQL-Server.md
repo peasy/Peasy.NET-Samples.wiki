@@ -22,3 +22,5 @@ Notice that there are two configuration sections for data proxies; one for Entit
 Before running the application, be sure to [setup SQL Server](https://github.com/peasy/Samples#sql-server-setup) after changing the configuration.
 
 To run the application, set the WPF and Web Api projects as the startup projects in the solution and run the application.
+
+Watch the configuration video [here](https://youtu.be/eq8s4lK-h4U).
