@@ -26,4 +26,4 @@ Before running the application, be sure to [setup SQL Server](https://github.com
 
 To run the application, set the WPF and Web Api projects as the startup projects in the solution and run the application.
 
-Watch the configuration video [here](https://youtu.be/eq8s4lK-h4U).
+Watch the configuration video [here](https://youtu.be/VfYmvPptrDg).
