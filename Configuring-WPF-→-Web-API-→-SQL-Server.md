@@ -1,6 +1,8 @@
 #### WPF &#8594; Web API &#8594; SQL Server
 ![WPF &#8594; API &#8594 In Memory](https://www.dropbox.com/s/7k1kz1j9k3tueax/WPF-API-SQL%20%281%29.png?dl=0&raw=1)
 
+Watch the configuration video [here](https://youtu.be/VfYmvPptrDg).
+
 In this scenario, the WPF client consumes [business services](https://github.com/peasy/Peasy.NET/wiki/ServiceBase) that are injected with [data proxies](https://github.com/peasy/Peasy.NET/wiki/Data-Proxy) that use HTTP (via HttpClient) to communicate with the Web API application.  In turn, the Web API application uses business services that are injected with data proxies that use Entity Framework 6.0 to communicate with a SQL Server database.
 
 To configure the WPF application to use business services that are injected with HTTP data proxies, locate the ```MainWindow_Loaded``` event handler in the [MainWindow](https://github.com/peasy/Samples/blob/master/Orders.com.WPF/MainWindow.xaml.cs) class and ensure the following line exists:
@@ -25,5 +27,3 @@ Notice that there are two configuration sections for data proxies; one for Entit
 Before running the application, be sure to [setup SQL Server](https://github.com/peasy/Samples#sql-server-setup) after changing the configuration. 
 
 To run the application, set the WPF and Web Api projects as the startup projects in the solution and run the application.
-
-Watch the configuration video [here](https://youtu.be/VfYmvPptrDg).
